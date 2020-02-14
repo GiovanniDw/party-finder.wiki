@@ -45,7 +45,7 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
 - Super like someone 
 
 # Bumble 
-
+![Tinder-logo](assets/bumble-ss.png)
 ### User Intentions 
 - Looking for a date
 - Looking for a long-term/short-term relationship
