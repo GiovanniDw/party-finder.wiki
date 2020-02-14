@@ -1,8 +1,11 @@
 Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchmark-creation)    
 For my project I had to perform a contextual analysis. Looked ar some existing dating sites and created an overview of characterisics. By doing this, I'll get inspiration, insights and design patterns that i can use for my project. 
 
-# Tinder 
-![Tinder-logo](assets/tinder-ss.png)
+# Tinder:
+![Tinder-app](assets/tinder-logo.png)
+
+
+![Tinder-app](assets/tinder-ss.png)
 
 ### User intentions
 - Looking for a date
@@ -45,7 +48,7 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 - Super like someone 
 
 # Bumble 
-![Tinder-logo](assets/bumble-ss.png)
+![Tinder-app](assets/bumble-ss.png)
 ### User Intentions 
 - Looking for a date
 - Looking for a long-term/short-term dating
