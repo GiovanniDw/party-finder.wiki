@@ -3,19 +3,19 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
 # Tinder 
 ![Tinder-logo](assets/tinder-ss.png)
 
-*User intentions*
+**User intentions**
 
 - Looking for a date
 - Looking for a long-term/short-term relationship
 - Looking for a friend
 
-*User Search*
+**User Search**
 - Looking for both (wo)man
 - Filter
   - by Distance
   - by Age
 
-*User Actions*
+**User Actions**
 - Register
 - Create/Edit Profile
 - Like/Dislike/Superlike
@@ -41,18 +41,18 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
     - Turn off ads 
 - Send/Recieve Messages & Pictures
 
-*Playfull User Interactions*
+**Playfull User Interactions**
 - Super like someone 
 
 # Bumble 
 
-*User Intentions*
+**User Intentions**
 - Looking for a date
 - Looking for a long-term/short-term relationship
 - Looking for a friend
 - Expanding network
 
-*User Search*
+**User Search**
 - Looking for both (wo)man
 - Filter
   - by Distance
@@ -64,7 +64,7 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
   - by (Weed)Smokers
   - by Pet owners
 
-*User Actions*
+**User Actions**
 - Register
 - Create/Edit Profile
 - Like/Dislike
@@ -73,7 +73,7 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
   - Be shown to more people 
 - Send/Recieve Messages & Pictures
 
-*Playfull User Interactions*
+**Playfull User Interactions**
 - Let womans Talk first
 
 
