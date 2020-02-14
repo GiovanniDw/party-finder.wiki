@@ -1,4 +1,4 @@
 **Week 1**
-- [Research](Research.md) 
-- [Style Guide](style-guide.md)
+- [Research](Research) 
+- [Style Guide](style-guide)
 
