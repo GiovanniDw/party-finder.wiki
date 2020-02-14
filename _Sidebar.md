@@ -1,4 +1,6 @@
+[Home](Home) 
+
 **Week 1**
-- [Research](Research) 
+- [Benchmark](Benchmark) 
 - [Style Guide](style-guide)
 

@@ -1,4 +1,5 @@
 Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchmark-creation)    
+For my project I had to perform a contextual analysis. Looked ar some existing dating sites and created an overview of characterisics. By doing this, I'll get inspiration, insights and design patterns that i can use for my project. 
 
 # Tinder 
 ![Tinder-logo](assets/tinder-ss.png)
