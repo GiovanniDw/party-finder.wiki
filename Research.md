@@ -4,16 +4,15 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
 ![Tinder-logo](assets/tinder-ss.png)
 
 ### User intentions
-
 - Looking for a date
 - Looking for a long-term/short-term relationship
 - Looking for a friend
 
 ### User Search
-- Looking for both (wo)man
-- Filter
-  - by Distance
-  - by Age
+- Filter by
+  - Gender
+  - Distance
+  - Age
 
 ### User Actions 
 - Register
@@ -48,21 +47,21 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
 ![Tinder-logo](assets/bumble-ss.png)
 ### User Intentions 
 - Looking for a date
-- Looking for a long-term/short-term relationship
+- Looking for a long-term/short-term dating
 - Looking for a friend
 - Expanding network
 
 ### User Search
-- Looking for both (wo)man
-- Filter
-  - by Distance
-  - by Age
-  - by Verified
-  - by Height
-  - by Education
-  - by Alcohol use
-  - by (Weed)Smokers
-  - by Pet owners
+- Filter by
+  - Gender
+  - Distance
+  - Age
+  - Verified
+  - Height
+  - Education
+  - Alcohol use
+  - (Weed)Smokers
+  - Pet owners
 
 ### User Actions 
 - Register
@@ -76,4 +75,61 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
 ### Playfull User Interactions
 - Let womans Talk first
 
+# OkCupid
+![OkCupid-app](assets/okcupid-ss.png)
+
+### User Intentions 
+- Looking for Hookups
+- Looking for New friends
+- Looking for a long-term/short-term dating
+
+### User Search
+- Filter by
+  - Gender
+  - Distance
+  - Age
+  - Looks
+    - Height
+    - Attractiveness
+    - Body type
+  - Background
+    - Ethnicity
+    - Religion
+    - Language
+  - Availability
+    - Status (Single or not)
+    - Monogamous
+    - Looking for 
+      - Friends
+      - Dating
+      - Hookups
+  - Vices
+    - Smokes
+    - Drinks
+    - Drugs
+
+### User Actions 
+- Register
+- Create/Edit Profile
+- Like/Dislike
+- Upgrade account
+  - Basic
+    - See people who like you
+    - Fine tune matches
+    - Unlimited likes
+    - See if messages are read
+    - No ads
+  - Premium
+    - Get Boost
+    - See people who like you
+    - Fine tune matches
+    - Unlimited likes
+    - See if messages are read
+    - No ads
+    - Be shown to more people 
+- Send/Recieve Messages & Pictures
+- Answer multiple choise questions
+
+### Playfull User Interactions
+- See % of compatablilty by answered questions.
 
