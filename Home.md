@@ -4,5 +4,12 @@ This Wiki is a collection of results from my research for the [Project Tech](htt
 
 **Week 1**
 - [Benchmark](Benchmark) 
-- [Style Guide](style-guide)
+- [Style Guide](Styleguide)
+
+**Week 2**
+- [Write, Sketch and Design](Write-sketch-and-design) 
+
+
+
+
 
