@@ -2,7 +2,7 @@
 
 # Logo
 
-![Logo](logo.svg)
+![Logo](assets/logo.svg)
 
 # Color Pallettes
 
