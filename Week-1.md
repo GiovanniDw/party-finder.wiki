@@ -1,8 +1,10 @@
+# Benchmark
+
 Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchmark-creation) 
    
 For my project I had to perform a contextual analysis. Looked ar some existing dating sites and created an overview of characterisics. By doing this, I'll get inspiration, insights and design patterns that i can use for my project. 
 
-# Tinder
+## Tinder
 
 
 ![Tinder-app](assets/tinder-ss.png)
@@ -47,7 +49,7 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ### Playfull User Interactions
 - Super like someone 
 
-# Bumble 
+## Bumble 
 ![Tinder-app](assets/bumble-ss.png)
 ### User Intentions 
 - Looking for a date
@@ -79,7 +81,7 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ### Playfull User Interactions
 - Let womans Talk first
 
-# OkCupid
+## OkCupid
 ![OkCupid-app](assets/okcupid-ss.png)
 
 ### User Intentions 
@@ -136,4 +138,24 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 ### Playfull User Interactions
 - See % of compatablilty by answered questions.
+
+# StyleGuide 
+
+[Styleguide](https://giovannidw.github.io/dating-app/index.html)
+
+# Logo
+
+![Logo](assets/logo.svg)
+
+# Color Pallettes
+
+# Fonts
+
+[Roboto](https://fonts.google.com/specimen/Roboto)
+
+# Icons
+
+[Ionicons](https://ionicons.com)
+
+# Visuals
 
