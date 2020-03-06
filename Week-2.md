@@ -11,3 +11,6 @@
 ### Wireframes & Wireflow
 
 ![Discovery](assets/Discovery.png)
+
+# Static Site
+
