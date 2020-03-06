@@ -5,5 +5,6 @@
 - [Style Guide](Week-1#styleguide)
 
 [**Week 2**](Week-2)
-- [Write, Sketch and Design](Write-sketch-and-design) 
+- [Write, Sketch and Design](Week-2#Write-sketch-and-design) 
+- [Static SIte](Week-2#static-site) 
 
