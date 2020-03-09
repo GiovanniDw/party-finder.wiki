@@ -141,12 +141,10 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 # StyleGuide 
 
-[Styleguide](https://giovannidw.github.io/dating-app/index.html)
+[Styleguide](https://giovannidw.github.io/party-finder/app/static/styleguide.html)
 
 
 # Icons
 
 [Ionicons](https://ionicons.com)
-
-
 
