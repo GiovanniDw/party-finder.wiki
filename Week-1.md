@@ -1,26 +1,38 @@
-# Benchmark
+# Research
+
+## Benchmark
 
 Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchmark-creation) 
-   
+
 For my project I had to perform a contextual analysis. Looked ar some existing dating sites and created an overview of characterisics. By doing this, I'll get inspiration, insights and design patterns that i can use for my project. 
 
-## Tinder
+| Apps                       | Tinder                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       | Bumble | OkCupid |     |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------ | ------- | --- |
+| User Intentions            | Looking for a date<br/>Looking for a long-term/short-term relationship<br/>Looking for a friend                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |        |         |     |
+| User Search                | Filter by<br/>Gender<br/>Distance<br/>Age                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |        |         |     |
+| User Actions               | Register<br/>Create/Edit Profile<br/>Like/Dislike/Superlike<br/>Upgrade account<br/>Pro<br/>See who likes you<br/>Unlimited likes<br/>1 Free Boost a month (To get more likes)<br/>Choose who sees you<br/>Change location to anywhere<br/>Limit what others see about you<br/>5 free super likes a day<br/>Unlimited Rewinds<br/>Turn off ads<br/>Tinder+<br/>Unlimited likes<br/>1 Free Boost a Month<br/>Choose who sees you<br/>Change location to anywhere<br/>Limit what others see about you<br/>5 free super likes a day<br/>Unlimited Rewinds<br/>Turn off ads<br/>Send/Recieve Messages & Pictures |        |         |     |
+| Playfull User interactions |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |        |         |     |
+|                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |        |         |     |
 
+### Tinder
 
 ![Tinder-app](assets/tinder-ss.png)
 
-### User intentions
+#### User intentions
+
 - Looking for a date
 - Looking for a long-term/short-term relationship
 - Looking for a friend
 
 ### User Search
+
 - Filter by
   - Gender
   - Distance
   - Age
 
-### User Actions 
+### User Actions
+
 - Register
 - Create/Edit Profile
 - Like/Dislike/Superlike
@@ -47,17 +59,22 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 - Send/Recieve Messages & Pictures
 
 ### Playfull User Interactions
+
 - Super like someone 
 
-## Bumble 
+## Bumble
+
 ![Tinder-app](assets/bumble-ss.png)
-### User Intentions 
+
+### User Intentions
+
 - Looking for a date
 - Looking for a long-term/short-term dating
 - Looking for a friend
 - Expanding network
 
 ### User Search
+
 - Filter by
   - Gender
   - Distance
@@ -69,7 +86,8 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
   - (Weed)Smokers
   - Pet owners
 
-### User Actions 
+### User Actions
+
 - Register
 - Create/Edit Profile
 - Like/Dislike
@@ -79,17 +97,21 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 - Send/Recieve Messages & Pictures
 
 ### Playfull User Interactions
+
 - Let womans Talk first
 
 ## OkCupid
+
 ![OkCupid-app](assets/okcupid-ss.png)
 
-### User Intentions 
+### User Intentions
+
 - Looking for Hookups
 - Looking for New friends
 - Looking for a long-term/short-term dating
 
 ### User Search
+
 - Filter by
   - Gender
   - Distance
@@ -114,7 +136,8 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
     - Drinks
     - Drugs
 
-### User Actions 
+### User Actions
+
 - Register
 - Create/Edit Profile
 - Like/Dislike
@@ -137,14 +160,13 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 - Answer multiple choise questions
 
 ### Playfull User Interactions
+
 - See % of compatablilty by answered questions.
 
-# StyleGuide 
+# StyleGuide
 
 [Styleguide](https://giovannidw.github.io/party-finder/app/static/styleguide.html)
-
 
 # Icons
 
 [Ionicons](https://ionicons.com)
-

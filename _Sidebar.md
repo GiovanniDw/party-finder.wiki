@@ -1,21 +1,24 @@
-## [Home](Home) 
+## [Home](Home)
 
 - [**Week 1**](Week-1)
+  
   - [Bench Mark](Week-1#benchmark)
   - [Style Guide](Week-1#styleguide)
 
 - [**Week 2**](Week-2)
+  
   - [Write, Sketch and Design](Week-2#Write-sketch-and-design) 
   - [Static Site](Week-2#static-site) 
 
 - [**Week 3**](Week-3)
+  
   - [Start Building your feature](Week-3#start-building-your-feature) 
   - [Performing Technical Research](Week-3#performing-technical-research) 
 
 - [**Week 4**](Week-4)
+  
   - [Linting](Week-4#linting) 
   - [Extensions](Week-4#extensions) 
   - [Requirements List](Week-4#requirements-list)
-
 
 

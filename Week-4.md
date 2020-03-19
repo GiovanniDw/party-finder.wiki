@@ -59,13 +59,3 @@ Linters are also available as plugins for tools and sometimes they are directly 
 - Could have
 - Won't have 
 
-```flow
-st=>start: Start
-e=>end
-op=>operation: My Operation
-cond=>condition: Yes or No?
-
-st->op->cond
-cond(yes)->e
-cond(no)->op
-```
