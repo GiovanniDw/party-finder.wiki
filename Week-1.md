@@ -45,10 +45,16 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ![Tinder.png](assets/tinder/logo.png)
 
 #### Colors
+
 ![Tinder.png](assets/tinder/colors.png)
+
 #### Fonts
 
+- [ProximaNova](https://fonts.adobe.com/fonts/proxima-nova)
+
 #### Visuals & Photography
+
+![Tinder.png](assets/tinder/vp.png)
 
 ### Bumble
 
@@ -57,14 +63,18 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ![Bumble](assets/bumble/logo.png)
 
 #### Colors
+
 ![Bumble](assets/bumble/colors.png)
+
 #### Fonts
 
-- BebasNeueBold
+- [BebasNeueBold](https://www.fontfabric.com/fonts/bebas-neue/)
 
-- PlutoLight
+- [PlutoLight](https://www.fonts.com/font/hvd-fonts/pluto)
 
 #### Visuals & Photography
+
+![Bumble](assets/bumble/vp.png)
 
 ### OkCupid
 
@@ -73,14 +83,18 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ![OkCupid](assets/okcupid/logo.png)
 
 #### Colors
+
 ![OkCupid](assets/okcupid/colors.png)
+
 #### Fonts
 
-- GT America
+- [GT America](https://www.gt-america.com)
 
-- Trajan Bold
+- [Trajan Bold](https://www.fonts.com/font/adobe/trajan)
 
 #### Visuals & Photography
+
+![OkCupid](assets/okcupid/vp.png)
 
 ### Hinge
 
@@ -89,14 +103,18 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ![Hinge](assets/hinge/logo.png)
 
 #### Colors
+
 ![Hinge](assets/hinge/colors.png)
+
 #### Fonts
 
-- Modern Era
+- [Modern Era](https://familytype.co/#modernera)
 
-- TiemposHeadline-
+- [TiemposHeadline](https://klim.co.nz/retail-fonts/tiempos-headline/)
 
 #### Visuals & Photography
+
+![Hinge](assets/hinge/vp.png)
 
 ### GameTree
 
@@ -105,11 +123,15 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ![gametree](assets/gametree/logo.png)
 
 #### Colors
+
 ![gametree](assets/gametree/colors.png)
+
 #### Fonts
 
-- The Bold Font
+- [The Bold Font](https://www.cufonfonts.com/font/the-bold-font)
 
 - 
 
 #### Visuals & Photography
+
+![gametree](assets/gametree/vp.png)
