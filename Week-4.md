@@ -97,10 +97,14 @@ Indented Sass syntax Highlighting, Autocomplete & Formatter
 ### [Color Highlight](https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight)
 ![auto-rename](assets/color-hl.png)
 
-
+### [EJS language support](https://marketplace.visualstudio.com/items?itemName=DigitalBrainstem.javascript-ejs-support)  
 ![auto-rename](assets/ejs-lang.png)
+
+### [ejs Snippets](https://marketplace.visualstudio.com/items?itemName=TaodongWu.ejs-snippets)
 ![auto-rename](assets/html-snip.png)
-![auto-rename](assets/markdown.png)
+
+### [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+- ![auto-rename](assets/markdown.png)
 
 ## Tweaking settings & Shortcuts
 
