@@ -15,13 +15,121 @@
 
 ## Progressively Enhanced Feature
 
-# Performing Technical Research
+# Technical Research
 
-## Templating Engine
 
-|     |     |
-| --- | --- |
-|     |     |
+
+## [EJS](https://ejs.co)   
+EJS is a simple templating language that lets you generate HTML markup with plain JavaScript.  
+### Install   
+Easy to instal with NPM
+```
+$ npm install ejs
+```
+
+### Features
+
+- Complies with the Express view system
+- Static caching of intermediate JavaScript
+- Unbuffered code for conditionals etc `<% code %>`
+- Escapes html by default with `<%= code %>`
+- Unescaped buffering with `<%- code %>`
+- Supports tag customization
+- Filter support for designer-friendly templates
+- Includes
+- Client-side support
+- Newline slurping with `<% code -%>` or `<% -%>` or `<%= code -%>` or `<%- code -%>`
+
+### Example
+```html
+<% if (user) { %>
+    <h2><%= user.name %></h2>
+<% } %>
+```
+
+## [PUG](https://github.com/pugjs/pug)  
+Pug is a high-performance template engine heavily influenced by Haml and implemented with JavaScript for Node.js and browsers. 
+
+### Install
+```
+$ npm install pug-cli -g
+```
+
+### Syntax
+```pug
+doctype html
+html(lang="en")
+  head
+    title= pageTitle
+    script(type='text/javascript').
+      if (foo) bar(1 + 5)
+  body
+    h1 Pug - node template engine
+    #container.col
+      if youAreUsingPug
+        p You are amazing
+      else
+        p Get on it!
+      p.
+        Pug is a terse and simple templating language with a
+        strong focus on performance and powerful features.
+```
+***
+
+## [Mongoose](https://mongoosejs.com)   
+Mongoose provides a straight-forward, schema-based solution to model your application data. It includes built-in type casting, validation, query building, business logic hooks and more, out of the box.
+
+Connect to DB
+```js
+var db = mongoose.connection;
+db.on('error', console.error.bind(console, 'connection error:'));
+db.once('open', function() {
+  // we're connected!
+});
+```
+
+## [Passportjs](https://github.com/jaredhanson/passport)  
+PassportJS is a Node package intended to be used with the ExpressJS web applications. It can be dropped into your application to add authentication support. Your application will instruct PassportJS to use one or more Strategies.
+
+### Strategies
+A Strategy is like middleware for PassportJS that attempts to authenticate a user based on a request. How the Strategy authenticates a user is dependent on the Strategy implementation you decide to use.
+
+### Sign in using username and password
+Use the [passport-local](https://github.com/jaredhanson/passport-local) package for the LocalStrategy. Users will simply authenticate using a username and password, and you'll configure the strategy on how to find the user in your database and then check the provided password is correct.
+
+*** 
+
+## [apicalypse](https://github.com/igdb/node-apicalypse)
+I will use apicalypse to show games the user can add to their profile. The user can also search for games. 
+
+Example
+```js
+const requestOptions = {
+    queryMethod: 'url',
+    method: 'post', // The default is `get`
+    baseURL: 'https://myapi.com',
+    headers: {
+        'Accept': 'application/json'
+    },
+    responseType: 'json',
+    timeout: 1000, // 1 second timeout
+    auth: { // Basic auth
+        username: 'janedoe',
+        password: 's00pers3cret'
+    }
+};
+
+const response = await apicalypse(requestOptions)
+    .fields('name,movies,age')
+    .limit(50)    
+    .query('age > 50 & movies != n')
+    // After setting the baseURL in the requestOptions,
+    // you can just use an endpoint in the request
+    .request('/actors'); 
+
+console.log(response.data);
+```
+
 
 ## npm Packages
 
