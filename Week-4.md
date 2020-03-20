@@ -19,10 +19,10 @@ JSCS
 ESLint
 
 ### How can you integrate these tools in your own project?
+
 Linters can be installed using npm or another package manager.   
 Linters can be used from the command line by passing in files.  
 Linters are also available as plugins for tools and sometimes they are directly integrated into editors.
-
 
 ### What are the difference between syntax and stylistic errors?
 
@@ -39,9 +39,12 @@ Linters are also available as plugins for tools and sometimes they are directly 
 # Extensions
 
 ## Theme
+
 ![theme](assets/theme.png)  
 ![icons](assets/theme-icons.png)
+
 ## Functionality Extensions
+
 ![auto-rename](assets/beautify.png)
 ![auto-rename](assets/sass.png)
 ![auto-rename](assets/color-hl.png)
@@ -51,11 +54,9 @@ Linters are also available as plugins for tools and sometimes they are directly 
 
 ## Tweaking settings & Shortcuts
 
-
 # Requirements List
 
 - Must have
 - Should have
 - Could have
 - Won't have 
-
