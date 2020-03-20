@@ -13,12 +13,12 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 | Looking for a friend                         |        | ✔️     | ✔️      | ✔️    | ✔️       |
 | looking for new potential users              | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | looking for an overview of user activity     | ✔️     | ✖️     | ✖️      | ✖️    | ✔️       |
-| **User Search**                              |        |        |         |       |          |
+| <details><summary>**User Search**</summary>  |        |        |         |       |          |
 | man looking for woman                        | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | man looking for man                          | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | woman looking for man                        | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | woman looking for woman                      | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| Filter Users By preferences                  | ✖️     | ✔️     | ✔️      | ✖️    | ✔️       |
+| Filter Users By preferences                  | ✖️     | ✔️     | ✔️      | ✖️    | ✔️       | </details> |
 | **User Actions**                             |        |        |         |       |          |
 | registering                                  | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | fill profile                                 | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
@@ -129,8 +129,6 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 #### Fonts
 
 - [The Bold Font](https://www.cufonfonts.com/font/the-bold-font)
-
-- 
 
 #### Visuals & Photography
 
