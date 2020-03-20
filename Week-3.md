@@ -2,22 +2,27 @@
 
 ## Routes to implement
 
-`/`   
 `/login`  
 `/register`  
+`/logout`  
+
 `/onboarding`  
+
 `/profile`  
-`/profile/edit`  
+`/profile/edit`
+
+`/`
+`/users/like/:id`
+`/users/dislike/:id`
+
 `/games`  
-`/games/search/`  
+`/games/search/`
+`/games/add/:id`
+`/games/remove/:id`  
 
 ## Templates
 
-## Progressively Enhanced Feature
-
 # Technical Research
-
-
 
 ## [EJS](https://ejs.co)   
 EJS is a simple templating language that lets you generate HTML markup with plain JavaScript.  
@@ -40,7 +45,7 @@ $ npm install ejs
 - Client-side support
 - Newline slurping with `<% code -%>` or `<% -%>` or `<%= code -%>` or `<%- code -%>`
 
-### Example
+### Example:
 ```html
 <% if (user) { %>
     <h2><%= user.name %></h2>
@@ -102,7 +107,7 @@ Use the [passport-local](https://github.com/jaredhanson/passport-local) package 
 ## [apicalypse](https://github.com/igdb/node-apicalypse)
 I will use apicalypse to show games the user can add to their profile. The user can also search for games. 
 
-Example
+Example:
 ```js
 const requestOptions = {
     queryMethod: 'url',

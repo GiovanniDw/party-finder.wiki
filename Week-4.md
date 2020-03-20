@@ -260,11 +260,19 @@ Indented Sass syntax Highlighting, Autocomplete & Formatter
 ### [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 ![auto-rename](assets/markdown.png)
 
-## Tweaking settings & Shortcuts
-
 # Requirements List
 
-- Must have
-- Should have
-- Could have
-- Won't have 
+## Must have    
+- Register/Login    
+- Add personal info 
+- Search for games  
+- Add games to profile  
+- Logout    
+- See profile of other users    
+## Should have
+- Remove game from profile  
+
+## Could have
+- Filter users  
+## Won't have 
+- Like/Dislike Profile  
