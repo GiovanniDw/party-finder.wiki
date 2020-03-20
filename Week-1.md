@@ -13,36 +13,28 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 | Looking for a friend                         |        | ✔️     | ✔️      | ✔️    | ✔️       |
 | looking for new potential users              | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | looking for an overview of user activity     | ✔️     | ✖️     | ✖️      | ✖️    | ✔️       |
-
-| User Search                 | Tinder | Bumble | OkCupid | Hinge | GameTree |
-| --------------------------- | ------ | ------ | ------- | ----- | -------- |
-| man looking for woman       | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| man looking for man         | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| woman looking for man       | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| woman looking for woman     | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| Filter Users By preferences | ✖️     | ✔️     | ✔️      | ✖️    | ✔️       |
-
-| User Actions                 | Tinder | Bumble | OkCupid | Hinge | GameTree |
-| ---------------------------- | ------ | ------ | ------- | ----- | -------- |
-| registering                  | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| fill profile                 | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| searching                    | ✖️     | ✖️     | ✔️      | ✖️    | ✔️       |
-| Like/Dislike Profile         | ✔️     | ✔️     | ✔️      | ✔️    | ✖️       |
-| upgrade account (get extras) | ✔️     | ✔️     | ✔️      | ✔️    | ✖️       |
-| Sending messages             | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| receiving messages           | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| sending pictures             | ✔️     | ✔️     | ✖️      | ✖️    | ✖️       |
-| receiving pictures           | ✔️     | ✔️     | ✖️      | ✖️    | ✖️       |
-| chatting                     | ✔️     | ✔️     | ✔️      |       | ✔️       |
-| facetime                     | ✖️     | ✔️     | ✖️      | ✖️    | ✖️       |
-
-| Playful User Interactions | Tinder | Bumble | OkCupid | Hinge | GameTree |
-| ------------------------- | ------ | ------ | ------- | ----- | -------- |
-| Ranking                   | ✖️     | ✖️     | ✔️      | ✖️    | ✔️       |
-| Liking                    | ✔️     | ✔️     | ✔️      | ✔️    | ✖️       |
-| Poking                    | ✖️     | ✖️     | ✔️      | ✔️    | ✔️       |
-
-
+| **User Search**                              |        |        |         |       |          |
+| man looking for woman                        | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| man looking for man                          | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| woman looking for man                        | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| woman looking for woman                      | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| Filter Users By preferences                  | ✖️     | ✔️     | ✔️      | ✖️    | ✔️       |
+| **User Actions**                             |        |        |         |       |          |
+| registering                                  | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| fill profile                                 | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| searching                                    | ✖️     | ✖️     | ✔️      | ✖️    | ✔️       |
+| Like/Dislike Profile                         | ✔️     | ✔️     | ✔️      | ✔️    | ✖️       |
+| upgrade account (get extras)                 | ✔️     | ✔️     | ✔️      | ✔️    | ✖️       |
+| Sending messages                             | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| receiving messages                           | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
+| sending pictures                             | ✔️     | ✔️     | ✖️      | ✖️    | ✖️       |
+| receiving pictures                           | ✔️     | ✔️     | ✖️      | ✖️    | ✖️       |
+| chatting                                     | ✔️     | ✔️     | ✔️      |       | ✔️       |
+| facetime                                     | ✖️     | ✔️     | ✖️      | ✖️    | ✖️       |
+| **Playful User Interactions**                |        |        |         |       |          |
+| Ranking                                      | ✖️     | ✖️     | ✔️      | ✖️    | ✔️       |
+| Liking                                       | ✔️     | ✔️     | ✔️      | ✔️    | ✖️       |
+| Poking                                       | ✖️     | ✖️     | ✔️      | ✔️    | ✔️       |
 
 ## StyleGuide
 
@@ -53,7 +45,7 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 ![Tinder.png](assets/tinder/logo.png)
 
 #### Colors
-
+![Tinder.png](assets/tinder/colors.png)
 #### Fonts
 
 #### Visuals & Photography
@@ -62,10 +54,10 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 #### Logo
 
-![Tinderpng](assets/bumble/logo.png)
+![Bumble](assets/bumble/logo.png)
 
 #### Colors
-
+![Bumble](assets/bumble/colors.png)
 #### Fonts
 
 - BebasNeueBold
@@ -78,10 +70,10 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 #### Logo
 
-![Tinderpng](assets/okcupid/logo.png)
+![OkCupid](assets/okcupid/logo.png)
 
 #### Colors
-
+![OkCupid](assets/okcupid/colors.png)
 #### Fonts
 
 - GT America
@@ -94,10 +86,10 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 #### Logo
 
-![Tinderpng](assets/hinge/logo.png)
+![Hinge](assets/hinge/logo.png)
 
 #### Colors
-
+![Hinge](assets/hinge/colors.png)
 #### Fonts
 
 - Modern Era
@@ -110,10 +102,10 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 #### Logo
 
-![Tinderpng](assets/gametree/logo.png)
+![gametree](assets/gametree/logo.png)
 
 #### Colors
-
+![gametree](assets/gametree/colors.png)
 #### Fonts
 
 - The Bold Font
