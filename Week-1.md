@@ -13,12 +13,12 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 | Looking for a friend                         |        | ✔️     | ✔️      | ✔️    | ✔️       |
 | looking for new potential users              | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | looking for an overview of user activity     | ✔️     | ✖️     | ✖️      | ✖️    | ✔️       |
-| <details><summary>**User Search**</summary>  |        |        |         |       |          |
+| **User Search**                              |        |        |         |       |          |
 | man looking for woman                        | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | man looking for man                          | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | woman looking for man                        | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | woman looking for woman                      | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
-| Filter Users By preferences                  | ✖️     | ✔️     | ✔️      | ✖️    | ✔️       | </details> |
+| Filter Users By preferences                  | ✖️     | ✔️     | ✔️      | ✖️    | ✔️       |
 | **User Actions**                             |        |        |         |       |          |
 | registering                                  | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
 | fill profile                                 | ✔️     | ✔️     | ✔️      | ✔️    | ✔️       |
