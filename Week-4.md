@@ -67,10 +67,10 @@ Linters are also available as plugins for tools and sometimes they are directly 
 With Stylistic Errors the code could still work. When there is an Syntax error it won't work most of the time.
 
 ## Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?
-> **What is EditorConfig?**
+> **What is EditorConfig?**  
 > EditorConfig helps maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readable and they work nicely with version control systems.
 
-- Example file 
+Example file 
 ```
 # EditorConfig is awesome: https://EditorConfig.org
 
@@ -111,13 +111,97 @@ indent_size = 2
 
 ## editorconfig
 
-## eslint
+## [eslint](https://eslint.org/docs/user-guide/getting-started)
+### Installation & Usage    
+You can install ESLint using npm or yarn:
+```
+npm install eslint --save-dev
+
+# or
+
+yarn add eslint --dev
+```
+You should then set up a configuration file:
+
+```$ npx eslint --init```
+After that, you can run ESLint on any file or directory like this:
+
+```$ npx eslint yourfile.js```
+It is also possible to install ESLint globally rather than locally (using npm install eslint --global). However, this is not recommended, and any plugins or shareable configs that you use must be installed locally in either case.
+
+My eslint config in `package.json`  
+```json
+"eslintIgnore": [
+    "*.ejs",
+    "node_modules/"
+  ],
+  "eslintConfig": {
+    "env": {
+      "browser": true,
+      "commonjs": true,
+      "es6": true,
+      "node": true
+    },
+    "extends": "eslint:recommended",
+    "globals": {
+      "Atomics": "readonly",
+      "SharedArrayBuffer": "readonly"
+    },
+    "parserOptions": {
+      "ecmaVersion": 2018
+    },
+    "rules": {
+      "indent": [
+        "error",
+        "tab"
+      ],
+      "linebreak-style": [
+        "error",
+        "unix"
+      ],
+      "quotes": [
+        "error",
+        "single"
+      ],
+      "semi": [
+        "error",
+        "always"
+      ],
+      "no-var": "error"
+    }
+  }
+
+```
+
 
 ## stylelint
+### Installation & Usage
+Use npm to install stylelint and its standard configuration:
+```npm install --save-dev stylelint stylelint-config-standard```
+Create a `.stylelintrc.json` configuration file in the root of your project:
+```json
+{
+  "extends": "stylelint-config-standard"
+}
+```
+Run stylelint on, for example, all the CSS files in your project:
+```npx stylelint "**/*.css"```
+This will lint your CSS for possible errors and stylistic issues.
 
-# Extensions
+My Stylelint Config in `package.json`:
+```json
+ "stylelint": {
+    "extends": "stylelint-config-standard",
+    "rules": {
+      "indentation": "tab",
+      "number-leading-zero": "never",
+      "no-descending-specificity": null
+    }
+  }
+```
 
-## Theme
+# Extensions    
+## Theme    
 ### [One Dark Pro](https://github.com/Binaryify/OneDark-Pro)    
 Atom's iconic One Dark theme, and one of the most installed themes for VS Code!
 ![theme](assets/theme.png)  
