@@ -8,17 +8,17 @@
 
 `/onboarding`  
 
-`/profile`  
-`/profile/edit`
+`/profile`    
+`/profile/edit`   
 
-`/`
-`/users/like/:id`
-`/users/dislike/:id`
+`/`   
+`/users/like/:id`   
+`/users/dislike/:id`    
 
 `/games`  
-`/games/search/`
-`/games/add/:id`
-`/games/remove/:id`  
+`/games/search/`    
+`/games/add/:id`    
+`/games/remove/:id`     
 
 ## Templates
 
