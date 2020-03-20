@@ -79,15 +79,25 @@ With Stylistic Errors the code could still work. When there is an Syntax error i
 # Extensions
 
 ## Theme
-
+### [One Dark Pro](https://github.com/Binaryify/OneDark-Pro)    
+Atom's iconic One Dark theme, and one of the most installed themes for VS Code!
 ![theme](assets/theme.png)  
+
+### [vscode-icons](https://github.com/vscode-icons/vscode-icons)    
 ![icons](assets/theme-icons.png)
 
 ## Functionality Extensions
-
+### [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
 ![auto-rename](assets/beautify.png)
+
+### [Sass](https://marketplace.visualstudio.com/items?itemName=Syler.sass-indented)
+Indented Sass syntax Highlighting, Autocomplete & Formatter
 ![auto-rename](assets/sass.png)
+
+### [Color Highlight](https://marketplace.visualstudio.com/items?itemName=naumovs.color-highlight)
 ![auto-rename](assets/color-hl.png)
+
+
 ![auto-rename](assets/ejs-lang.png)
 ![auto-rename](assets/html-snip.png)
 ![auto-rename](assets/markdown.png)
