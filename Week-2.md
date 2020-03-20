@@ -10,15 +10,10 @@ _**When** Situation, **I want to** motivation, **So I can** expected outcome_
 
 
 
-**When** I'm looking for someone to play videogames with **I want to** know what kind of Games they like, **So I can** see if we play the same games.        
-
-
-
-**When** I'm looking for someone to play videogames with **I want to** know what type of Genres they like, **So I can** see if we have intrests in common.
-
-
-
-**When** I'm looking for someone to play videogames with **I want to** know what type of platforms they have, **So I can** Play with them on other platforms as well.
+**When** I'm looking for someone to play videogames with
+- **I want to** know what kind of Games they like, **So I can** see if we play the same games.        
+- **I want to** know what type of Genres they like, **So I can** see if we have intrests in common.
+- **I want to** know what type of Platforms they have, **So I can** Play with them on other platforms as well.
 
 
 
