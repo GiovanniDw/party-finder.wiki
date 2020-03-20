@@ -20,7 +20,7 @@
 
 ## How can you integrate these tools in your own project?
 ### Javascript  
-[eslint](https://github.com/eslint/eslint)  
+- [eslint](https://github.com/eslint/eslint)  
 You can install ESLint using npm:
 ```$ npm install eslint --save-dev```
 You should then set up a configuration file:
@@ -40,15 +40,19 @@ After running eslint --init, you'll have a .eslintrc file in your directory. In 
 }
 ```     
 
-[jshint](https://github.com/jshint/jshint)
+- [jshint](https://github.com/jshint/jshint)      
 You may install it globally using the following command:
 
-```npm install -g jshint```
+```
+npm install -g jshint
+```     
 After this, you can use the jshint command-line interface.
 
 It is common to install JSHint as a development dependency within an existing Node.js project:
 
-```npm install --save-dev jshint```
+```
+npm install --save-dev jshint
+```     
 
 - [standart](https://github.com/standard/standard) 
 
