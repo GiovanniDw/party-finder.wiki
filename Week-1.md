@@ -6,23 +6,62 @@ Research method [Benchmark Creation](https://cmdmethods.nl/cards/library/benchma
 
 For my project I had to perform a contextual analysis. Looked ar some existing dating sites and created an overview of characterisics. By doing this, I'll get inspiration, insights and design patterns that i can use for my project. 
 
-| Apps                       | Tinder | Bumble | OkCupid |     |
-| -------------------------- | ------ | ------ | ------- | --- |
-| User Intentions            |        |        |         |     |
-| User Search                |        |        |         |     |
-| User Actions               |        |        |         |     |
-| Playfull User interactions |        |        |         |     |
-|                            | - [x]  |        |         |     |
+| User Intentions                              | Tinder | Bumble | OkCupid | Hinge | GameTree |
+| -------------------------------------------- | ------ | ------ | ------- | ----- | -------- |
+| looking for a date                           | ☑️     |        |         |       |          |
+| looking for a long-term serious relationship | ✔️     |        |         |       |          |
+| Looking for a friend                         | check✅ |        |         |       |          |
+| looking for new potential users              | 🚫     |        |         |       |          |
+| looking for an overview of user activity     |        |        |         |       |          |
+| looking for data analysis to market          |        |        |         |       |          |
 
-- [x] 
+***
+
+| User Search                 | Tinder | Bumble | OkCupid | Hinge | GameTree |
+| --------------------------- | ------ | ------ | ------- | ----- | -------- |
+| man looking for woman       |        |        |         |       |          |
+| man looking for man         |        |        |         |       |          |
+| woman looking for man       |        |        |         |       |          |
+| woman looking for woman     |        |        |         |       |          |
+| Filter Users By preferences |        |        |         |       |          |
+|                             |        |        |         |       |          |
+
+- 
 
 
 
-- [ ] 
+***
+
+| User Actions                 | Tinder | Bumble | OkCupid | Hinge | GameTree |
+| ---------------------------- | ------ | ------ | ------- | ----- | -------- |
+| registering                  |        |        |         |       |          |
+| fill profile                 |        |        |         |       |          |
+| searching                    |        |        |         |       |          |
+| Like/Dislike Profile         |        |        |         |       |          |
+| upgrade account (get extras) |        |        |         |       |          |
+| Sending messages             |        |        |         |       |          |
+| receiving messages           |        |        |         |       |          |
+| sending pictures             |        |        |         |       |          |
+| receiving pictures           |        |        |         |       |          |
+| chatting                     |        |        |         |       |          |
+| facetime                     |        |        |         |       |          |
 
 
 
-### Tinder
+
+
+***
+
+| Playful User Interactions | Tinder | Bumble | OkCupid | Hinge | GameTree |
+| ------------------------- | ------ | ------ | ------- | ----- | -------- |
+| Ranking                   |        |        |         |       |          |
+| Liking                    |        |        |         |       |          |
+| Poking                    |        |        |         |       |          |
+| Playing Minigames         |        |        |         |       |          |
+
+***
+
+- ### Tinder
 
 ![Tinder-app](assets/tinder-ss.png)
 
@@ -72,7 +111,7 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 ## Bumble
 
-![Tinder-app](assets/bumble-ss.png)
+![Tinder-app](assets/bumble/bumble-ss.png)
 
 ### User Intentions
 
@@ -171,10 +210,12 @@ For my project I had to perform a contextual analysis. Looked ar some existing d
 
 - See % of compatablilty by answered questions.
 
-# StyleGuide
+## StyleGuide
 
-[Styleguide](https://giovannidw.github.io/party-finder/app/static/styleguide.html)
+### Tinder
 
-# Icons
+#### Logo
 
-[Ionicons](https://ionicons.com)
+![Tinder.png](assets/Tinder.png)
+
+#### Color palette
