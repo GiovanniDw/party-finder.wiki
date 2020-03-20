@@ -74,7 +74,7 @@ With Stylistic Errors the code could still work. When there is an Syntax error i
 > **What is EditorConfig?**  
 > EditorConfig helps maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readable and they work nicely with version control systems.
 
-Example file 
+Example file:
 ```
 # EditorConfig is awesome: https://EditorConfig.org
 
@@ -115,6 +115,33 @@ indent_size = 2
 
 ## editorconfig
 
+```
+# EditorConfig helps developers define and maintain consistent
+# coding styles between different editors and IDEs
+# editorconfig.org
+
+root = true
+
+
+[*]
+
+# Change these settings to your own preference
+indent_style = tab
+indent_size = 4
+
+# We recommend you to keep these unchanged
+end_of_line = lf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.md]
+insert_final_newline = false
+trim_trailing_whitespace = false
+
+[*.ejs]
+trim_trailing_whitespace = false    
+```     
 ## [eslint](https://eslint.org/docs/user-guide/getting-started)
 ### Installation & Usage    
 You can install ESLint using npm or yarn:
