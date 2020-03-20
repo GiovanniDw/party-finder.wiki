@@ -67,6 +67,45 @@ Linters are also available as plugins for tools and sometimes they are directly 
 With Stylistic Errors the code could still work. When there is an Syntax error it won't work most of the time.
 
 ## Investigate EditorConfig. What could be the advantage of using it alongside a linter in your project?
+> **What is EditorConfig?**
+> EditorConfig helps maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs. The EditorConfig project consists of a file format for defining coding styles and a collection of text editor plugins that enable editors to read the file format and adhere to defined styles. EditorConfig files are easily readable and they work nicely with version control systems.
+
+- Example file 
+```
+# EditorConfig is awesome: https://EditorConfig.org
+
+# top-most EditorConfig file
+root = true
+
+# Unix-style newlines with a newline ending every file
+[*]
+end_of_line = lf
+insert_final_newline = true
+
+# Matches multiple files with brace expansion notation
+# Set default charset
+[*.{js,py}]
+charset = utf-8
+
+# 4 space indentation
+[*.py]
+indent_style = space
+indent_size = 4
+
+# Tab indentation (no size specified)
+[Makefile]
+indent_style = tab
+
+# Indentation override for all JS under lib directory
+[lib/**.js]
+indent_style = space
+indent_size = 2
+
+# Matches the exact files either package.json or .travis.yml
+[{package.json,.travis.yml}]
+indent_style = space
+indent_size = 2
+```
 
 # Linting Setup
 
@@ -104,7 +143,7 @@ Indented Sass syntax Highlighting, Autocomplete & Formatter
 ![auto-rename](assets/html-snip.png)
 
 ### [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
-- ![auto-rename](assets/markdown.png)
+![auto-rename](assets/markdown.png)
 
 ## Tweaking settings & Shortcuts
 
