@@ -23,7 +23,7 @@
   - [Conflicts](Week-5#conflicts)       
 
 - [**Week 7**](Week-7)
-  - [Design & Describe MVP](Week-7#design--describe-mvp)
-  - [Code Style](Week-7#code-style)
-  - [Technical Research](Week-7#technical-research)
+ - [Design & Describe MVP](Week-7#design--describe-mvp)
+ - [Code Style](Week-7#code-style)
+ - [Technical Research](Week-7#technical-research)
 
